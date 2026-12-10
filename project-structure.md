@@ -1,0 +1,19 @@
+# Estructura recomendada del proyecto
+00_ficha-editorial.md
+01_indice-aprobado.md
+02_biblia-del-libro.md
+03_registro-de-aprobaciones.md
+04_matriz-de-fuentes.md
+capitulos/
+  capitulo-01.md
+  capitulo-02.md
+  ...
+edicion/
+  informe-editorial.md
+  correccion-final.md
+produccion/
+  manuscrito-maestro.docx
+  lectura.pdf
+  ebook.epub
+  portada/
+  preflight.md

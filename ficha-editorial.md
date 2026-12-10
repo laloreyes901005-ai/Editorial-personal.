@@ -1,0 +1,19 @@
+# FICHA EDITORIAL
+- Título provisional:
+- Subtítulo:
+- Autor/a:
+- Género y subgénero:
+- Tipo de obra:
+- Lector ideal / edad / conocimientos:
+- Propósito y promesa:
+- Diferencial:
+- Tono y voz:
+- Idioma y variedad:
+- Extensión estimada:
+- Alcance y límites:
+- Temas sensibles:
+- Estructura propuesta:
+- Investigación requerida:
+- Fuentes y normas de cita:
+- Formato final:
+- Decisiones pendientes:

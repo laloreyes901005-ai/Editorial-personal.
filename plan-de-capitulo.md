@@ -1,0 +1,14 @@
+# PLAN DE CAPÍTULO
+- Libro:
+- Capítulo:
+- Estado: aprobado para escritura / en preparación
+- Propósito:
+- Idea central:
+- Lector y conocimiento previo:
+- Contenido obligatorio:
+- Secuencia / escenas / apartados:
+- Evidencia y fuentes:
+- Continuidad con capítulos anteriores:
+- Puente al siguiente:
+- Extensión orientativa:
+- Riesgos de repetición o contradicción:
